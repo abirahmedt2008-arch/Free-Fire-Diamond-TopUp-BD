@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Fire Diamond Top-Up BD</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Orbitron', sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+header{
+    text-align:center;
+    padding:20px;
+    background:black;
+    font-size:28px;
+    font-weight:700;
+    color:#ffcc00;
+}
+.container{
+    padding:20px;
+    max-width:1000px;
+    margin:auto;
+}
+.packages{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+.card{
+    background:#111;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 0 15px #ffcc00;
+}
+.card h2{
+    color:#ffcc00;
+}
+.price{
+    font-size:22px;
+    margin:10px 0;
+}
+button{
+    background:#ffcc00;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+button:hover{
+    background:#ffaa00;
+}
+.payment{
+    margin-top:30px;
+    padding:20px;
+    background:#000;
+    border-radius:10px;
+}
+input,select{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+}
+footer{
+    text-align:center;
+    padding:15px;
+    background:black;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🔥 Free Fire Diamond Top-Up BD 🔥
+</header>
+
+<div class="container">
+
+<h2>💎 Diamond Packages</h2>
+
+<div class="packages">
+
+<div class="card">
+<h2>25 Diamond</h2>
+<div class="price">18 Taka</div>
+<button onclick="selectPackage('25 Diamond - 18 Taka')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>50 Diamond</h2>
+<div class="price">30 Taka</div>
+<button onclick="selectPackage('50 Diamond - 30 Taka')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>70 Diamond</h2>
+<div class="price">50 Taka</div>
+<button onclick="selectPackage('70 Diamond - 50 Taka')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>200 Diamond</h2>
+<div class="price">110 Taka</div>
+<button onclick="selectPackage('200 Diamond - 110 Taka')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>Weekly Membership</h2>
+<div class="price">130 Taka</div>
+<button onclick="selectPackage('Weekly - 130 Taka')">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>Monthly Membership</h2>
+<div class="price">630 Taka</div>
+<button onclick="selectPackage('Monthly - 630 Taka')">Buy Now</button>
+</div>
+
+</div>
+
+<div class="payment">
+<h2>📲 Payment Information</h2>
+<p><strong>bKash:</strong> 01408230731</p>
+<p><strong>Nagad:</strong> 01952992853</p>
+
+<h3>📝 Complete Your Order</h3>
+
+<form onsubmit="submitOrder(event)">
+<input type="text" placeholder="Enter Free Fire UID" required>
+<input type="text" id="selectedPackage" placeholder="Selected Package" readonly required>
+<select required>
+<option value="">Select Payment Method</option>
+<option>bKash</option>
+<option>Nagad</option>
+</select>
+<input type="text" placeholder="Enter Transaction ID" required>
+<button type="submit">Submit Order</button>
+</form>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Free Fire Top-Up BD | Fast & Secure Service
+</footer>
+
+<script>
+function selectPackage(packageName){
+    document.getElementById("selectedPackage").value = packageName;
+    window.scrollTo(0,document.body.scrollHeight);
+}
+
+function submitOrder(event){
+    event.preventDefault();
+    alert("Order Submitted Successfully! We will process your top-up soon.");
+}
+</script>
+
+</body>
+</html>
